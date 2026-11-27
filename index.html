@@ -4,15 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Portfolio</title>
+    <link rel="stylesheet" href="CSS/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <!--header section-->
-    <header>
+    <header class="header">
       <h1>My Portfolio</h1>
     </header>
 
     <!--navigation links-->
-    <nav>
+    <nav class="navigation">
       <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -25,7 +31,7 @@
     <!--main sectiion-->
     <main>
       <!-- home section -->
-      <section id="about">
+      <section id="home" class="section">
         <h2>Hello, I'm a future Software Developer</h2>
         <p>
           Welcome to my personal Portfolio.I'm learning and building my journey
@@ -33,8 +39,18 @@
         </p>
       </section>
 
+      <!-- about section -->
+      <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+          I'm a motivated beginner learning web development. I'm currently
+          studying HTML, CSS, and Git and GitHub, and I enjoy building projects
+          that help me grow my skills every day.
+        </p>
+      </section>
+
       <!-- work section -->
-      <section id="work">
+      <section id="work" class="section">
         <h2>I'm currently a Sales Professional</h2>
         <p>
           I'm currently working at an electronics shop where we sell phones,
@@ -43,7 +59,7 @@
       </section>
 
       <!-- resume section -->
-      <section id="resume">
+      <section id="resume" class="section">
         <h2>My Resume</h2>
 
         <h3>Education</h3>
@@ -51,7 +67,7 @@
         <p>Currently pursuing Software Development training</p>
 
         <h3>Technical Skills</h3>
-        <ul>
+        <ul class="skills-list">
           <li>HTML</li>
           <li>CSS</li>
           <li>Git and GitHub</li>
@@ -59,22 +75,22 @@
       </section>
 
       <!-- contact section -->
-      <section id="contact">
+      <section id="contact" class="section">
         <h2>Contact Me</h2>
         <p>Feel free to get in touch with me using the form below</p>
-        <form>
-            <label>Email:abdirahmannur51@gmail.com</label>
-            <br>
-            <label>Phone:+254745457571</label>
-            <br>
-            <label>City:Nairobi, Kenya</label>
+        <form class="contact-info">
+          <label>Email:abdirahmannur51@gmail.com</label>
+
+          <label>Phone:+254745457571</label>
+
+          <label>City:Nairobi, Kenya</label>
         </form>
       </section>
     </main>
 
     <!-- footer section -->
-     <footer>
-        <p>&COPY;2026 My personal Portfolio. All rights reserved</p>
-     </footer>
+    <footer class="footer">
+      <p>&copy;2026 My personal Portfolio. All rights reserved</p>
+    </footer>
   </body>
 </html>

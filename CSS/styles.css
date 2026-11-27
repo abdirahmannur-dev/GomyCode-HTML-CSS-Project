@@ -1,0 +1,100 @@
+/* Universal reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. BODY: Roboto font, text color, page background */
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #333333;
+  background-color: #f4f6f8;
+  line-height: 1.6;
+}
+
+/* 3. HEADER: top part with the title */
+.header {
+  background-color: #1e3a5f;
+  color: white;
+  text-align: center;
+  padding: 30px 20px 10px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+}
+
+/* 4. NAVBAR */
+.navigation {
+  background-color: #1e3a5f;
+  text-align: center;
+  padding: 10px 0 20px;
+}
+
+.navigation ul {
+  list-style: none;            
+}
+
+.navigation li {
+  display: inline;             
+  margin: 0 15px;
+}
+
+.navigation a {
+  color: white;
+  text-decoration: none;       
+  font-weight: 500;
+}
+
+.navigation a:hover {
+  color: #ffc857;              
+  text-decoration: underline;
+}
+
+/* 5. SECTIONS: each block looks like a white card */
+.section {
+  background-color: white;
+  max-width: 800px;            
+  margin: 20px auto;           
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+  color: #1e3a5f;
+  margin-bottom: 10px;
+  border-bottom: 3px solid #ffc857;
+  display: inline-block;       
+}
+
+.section h3 {
+  margin-top: 15px;
+  color: #2a5d9f;
+}
+
+.section p {
+  margin-bottom: 8px;
+}
+
+/* 6. SKILLS LIST */
+.skills-list {
+  margin-left: 20px;          
+}
+
+/* 7. CONTACT DETAILS */
+.contact-info label {
+  display: block;              
+  margin-bottom: 5px;
+}
+
+/* 8. FOOTER */
+.footer {
+  background-color: #1e3a5f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 0.9rem;
+}
